@@ -1,0 +1,6 @@
+# Saivs' multi-draw indirect plug-in, forked to preload it in players and to build without SRP core. Its release
+# workflow attaches the package, with the prebuilt plug-ins, to each GitHub release.
+name = "io.github.ksp1retooled.mdi"
+repo = "KSP1Retooled/com.saivs.plugin.mdi"
+asset_match = '^io\.github\.ksp1retooled\.mdi-.*\.tgz$'
+prereleases = false
