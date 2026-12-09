@@ -93,3 +93,7 @@ jobs:
           folder: registry
           target-folder: upm
           force: false
+          # Name the app as the author. Otherwise the deploy commit carries the name and email address of the person
+          # who pushed to main.
+          git-config-name: ksp1retooled-automation[bot]
+          git-config-email: 351204809+ksp1retooled-automation[bot]@users.noreply.github.com
